@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\bll\\loginbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\loginbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89A2201-4393-55A6-9D91-4A8B521E893C}|PlatformViewModel\\PlatformViewModel.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\platformviewmodel\\dataview\\errordatastateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C89A2201-4393-55A6-9D91-4A8B521E893C}|PlatformViewModel\\PlatformViewModel.csproj|solutionrelative:platformviewmodel\\dataview\\errordatastateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EF39631-BEAE-A3C4-C466-B814D2530805}|PlatformModel\\PlatformModel.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\platformmodel\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EF39631-BEAE-A3C4-C466-B814D2530805}|PlatformModel\\PlatformModel.csproj|solutionrelative:platformmodel\\messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89A2201-4393-55A6-9D91-4A8B521E893C}|PlatformViewModel\\PlatformViewModel.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\platformviewmodel\\page\\halconviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C89A2201-4393-55A6-9D91-4A8B521E893C}|PlatformViewModel\\PlatformViewModel.csproj|solutionrelative:platformviewmodel\\page\\halconviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89A2201-4393-55A6-9D91-4A8B521E893C}|PlatformViewModel\\PlatformViewModel.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\platformviewmodel\\page\\communicationlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C89A2201-4393-55A6-9D91-4A8B521E893C}|PlatformViewModel\\PlatformViewModel.csproj|solutionrelative:platformviewmodel\\page\\communicationlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA886499-DF3D-8E39-3BFD-060B7D4442DA}|IBLL\\IBLL.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\ibll\\ibll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AA886499-DF3D-8E39-3BFD-060B7D4442DA}|IBLL\\IBLL.csproj|solutionrelative:ibll\\ibll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F53268B-64F9-039B-D8EC-45C529A3A1F9}|Logging\\Logging.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\logging\\logging.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7F53268B-64F9-039B-D8EC-45C529A3A1F9}|Logging\\Logging.csproj|solutionrelative:logging\\logging.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12632C24-3471-8B74-7040-96F9D1F85D74}|ConfigurationServices\\ConfigurationServices.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\configurationservices\\configurationservices.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{12632C24-3471-8B74-7040-96F9D1F85D74}|ConfigurationServices\\ConfigurationServices.csproj|solutionrelative:configurationservices\\configurationservices.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A983352B-3F62-4D36-B955-3329F8F453FF}|MVVM_Platform\\MVVM_Platform.csproj|f:\\gitworkercode\\2026\\c#\\studyall_platform\\mvvm_platform\\mvvm_platform\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A983352B-3F62-4D36-B955-3329F8F453FF}|MVVM_Platform\\MVVM_Platform.csproj|solutionrelative:mvvm_platform\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginBLL.cs",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\BLL\\LoginBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\LoginBLL.cs",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\BLL\\LoginBLL.cs",
+              "RelativeToolTip": "BLL\\LoginBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:45:50.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BLL",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "BLL\\BLL.csproj",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\BLL\\BLL.csproj",
+              "RelativeToolTip": "BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-15T11:45:44.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorDataStateViewModel.cs",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\PlatformViewModel\\Dataview\\ErrorDataStateViewModel.cs",
+              "RelativeDocumentMoniker": "PlatformViewModel\\Dataview\\ErrorDataStateViewModel.cs",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\PlatformViewModel\\Dataview\\ErrorDataStateViewModel.cs",
+              "RelativeToolTip": "PlatformViewModel\\Dataview\\ErrorDataStateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:30:52.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HalconViewModel.cs",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\PlatformViewModel\\Page\\HalconViewModel.cs",
+              "RelativeDocumentMoniker": "PlatformViewModel\\Page\\HalconViewModel.cs",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\PlatformViewModel\\Page\\HalconViewModel.cs",
+              "RelativeToolTip": "PlatformViewModel\\Page\\HalconViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:27:12.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Messages.cs",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\PlatformModel\\Messages.cs",
+              "RelativeDocumentMoniker": "PlatformModel\\Messages.cs",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\PlatformModel\\Messages.cs",
+              "RelativeToolTip": "PlatformModel\\Messages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:26:47.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CommunicationListViewModel.cs",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\PlatformViewModel\\Page\\CommunicationListViewModel.cs",
+              "RelativeDocumentMoniker": "PlatformViewModel\\Page\\CommunicationListViewModel.cs",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\PlatformViewModel\\Page\\CommunicationListViewModel.cs",
+              "RelativeToolTip": "PlatformViewModel\\Page\\CommunicationListViewModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA1wCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:24:54.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IBLL.csproj",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\IBLL\\IBLL.csproj",
+              "RelativeDocumentMoniker": "IBLL\\IBLL.csproj",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\IBLL\\IBLL.csproj",
+              "RelativeToolTip": "IBLL\\IBLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-15T11:22:21.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Logging.csproj",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\Logging\\Logging.csproj",
+              "RelativeDocumentMoniker": "Logging\\Logging.csproj",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\Logging\\Logging.csproj",
+              "RelativeToolTip": "Logging\\Logging.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-15T11:22:12.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DAL.csproj",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "DAL\\DAL.csproj",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\DAL\\DAL.csproj",
+              "RelativeToolTip": "DAL\\DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-15T11:22:09.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConfigurationServices.csproj",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\ConfigurationServices\\ConfigurationServices.csproj",
+              "RelativeDocumentMoniker": "ConfigurationServices\\ConfigurationServices.csproj",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\ConfigurationServices\\ConfigurationServices.csproj",
+              "RelativeToolTip": "ConfigurationServices\\ConfigurationServices.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-15T11:21:48.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\MVVM_Platform\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MVVM_Platform\\App.xaml.cs",
+              "ToolTip": "F:\\GitWorkerCode\\2026\\C#\\StudyAll_Platform\\MVVM_Platform\\MVVM_Platform\\App.xaml.cs",
+              "RelativeToolTip": "MVVM_Platform\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:16:53.633Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

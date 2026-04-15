@@ -1,0 +1,15 @@
+﻿global using CommunityToolkit.Mvvm.ComponentModel;
+global using Platform.Extensions.Enum;
+global using Platform.Extensions.Interfaces;
+global using System;
+global using System.Collections.Generic;
+global using System.Linq;
+global using System.Text;
+global using System.Text.Json.Serialization;
+global using System.Threading.Tasks;
+global using CommunityToolkit.Mvvm.Input;
+global using System.Windows;
+global using System.Diagnostics;
+global using System.Windows.Data;
+global using System.Globalization;
+global using System.Windows.Controls;

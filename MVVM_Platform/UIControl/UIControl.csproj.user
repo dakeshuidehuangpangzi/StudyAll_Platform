@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Cylinder.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="NumberControl.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Cylinder.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="NumberControl.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Style.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Themes\Generic.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>
