@@ -1,0 +1,87 @@
+﻿<UserControl
+    x:Class="MVVM_Platform.LoggerView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
+    xmlns:local="clr-namespace:MVVM_Platform.Views"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:view="clr-namespace:MVVM_Platform.Views"
+    xmlns:viewModel="clr-namespace:PlatformViewModel;assembly=PlatformViewModel"
+    d:DataContext="{d:DesignInstance Type=viewModel:LoggerViewModel}"
+    d:DesignHeight="450"
+    d:DesignWidth="800"
+    mc:Ignorable="d">
+    <UserControl.Resources>
+        <Style x:Key="DefCombox" TargetType="{x:Type ComboBox}">
+            <Setter Property="BorderBrush" Value="#23cefd" />
+            <Setter Property="Foreground" Value="Black" />
+            <Setter Property="ItemContainerStyle">
+                <Setter.Value>
+                    <Style TargetType="ComboBoxItem">
+                        <Setter Property="Background" Value="{x:Null}" />
+                        <Setter Property="Foreground" Value="Black" />
+                        <Setter Property="Height" Value="30" />
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate TargetType="{x:Type ComboBoxItem}">
+                                    <Border
+                                        x:Name="borderbg"
+                                        Padding="2,0"
+                                        BorderThickness="1"
+                                        CornerRadius="3">
+                                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                    </Border>
+                                    <ControlTemplate.Triggers>
+                                        <Trigger Property="IsSelected" Value="true">
+                                            <Setter TargetName="borderbg" Property="Background" Value="#23cefd" />
+                                        </Trigger>
+                                        <MultiTrigger>
+                                            <MultiTrigger.Conditions>
+                                                <Condition Property="IsSelected" Value="False" />
+                                                <Condition Property="IsMouseOver" Value="True" />
+                                            </MultiTrigger.Conditions>
+                                            <Setter TargetName="borderbg" Property="Background" Value="#ff8c69" />
+                                        </MultiTrigger>
+                                    </ControlTemplate.Triggers>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                    </Style>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <i:InvokeCommandAction Command="{Binding LoadedCommand}" />
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60" />
+            <RowDefinition Height="1*" />
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal">
+            <ComboBox
+                HorizontalAlignment="Center"
+                VerticalContentAlignment="Center"
+                DisplayMemberPath="ModuleName"
+                FontSize="20"
+                ItemsSource="{Binding LstLoggerModuleViewModel}"
+                SelectedItem="{Binding CurrentViewModel}"
+                Style="{StaticResource DefCombox}" />
+            <Button
+                Margin="20,0,0,0"
+                Command="{Binding AddMessageCommand}"
+                Content="添加log" />
+        </StackPanel>
+        <ContentControl Grid.Row="1" Content="{Binding CurrentViewModel}">
+            <ContentControl.Resources>
+                <DataTemplate DataType="{x:Type viewModel:LoggerModuleViewModel}">
+                    <view:LogModelView Margin="2" />
+                </DataTemplate>
+            </ContentControl.Resources>
+        </ContentControl>
+    </Grid>
+</UserControl>

@@ -1,0 +1,22 @@
+﻿<UserControl
+    x:Class="MVVM_Platform.HistoryPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:MVVM_Platform"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:view="clr-namespace:MVVM_Platform.Views"
+    xmlns:viewModel="clr-namespace:PlatformViewModel;assembly=PlatformViewModel"
+    d:DesignHeight="750"
+    d:DesignWidth="1100"
+    mc:Ignorable="d">
+    <Grid>
+        <ContentControl Grid.Row="1" Content="测试">
+            <ContentControl.Resources>
+                <DataTemplate DataType="{x:Type viewModel:AddSubscriptionDialogViewModel}">
+                    <view:LogModelView Margin="3" />
+                </DataTemplate>
+            </ContentControl.Resources>
+        </ContentControl>
+    </Grid>
+</UserControl>
